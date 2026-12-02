@@ -31,7 +31,7 @@
 - High Availability
 - High Query performace
 - CP: MongoDB, Key-value stores
-- AP: Graph databases, DynamoDB,
+- AP: Graph databases, DynamoDB
 
 ### Why MongoDB prioritize CP by default ?
 

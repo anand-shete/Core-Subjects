@@ -8,7 +8,7 @@ A Race Condition is an undesirable situation where the output of a program depen
 
 ### Critical Section Problem
 
-The section of code where shared resources are accessed and mutated is called the Critical Section. To prevent data corruption, any solution to the Critical Section problem must satisfy three strict rules:
+The section of code where shared resources are accessed and mutated is called the Critical Section. To prevent data corruption, **any solution to the Critical Section problem must satisfy three strict rules**:
 
 1. **Mutual Exclusion**: If Thread A is executing inside the critical section, other threads must wait for execution.
 2. **Progress**: If no thread is executing in the critical section, and some threads want to enter, only those threads can participate in deciding who gets to go next. The decision cannot be postponed indefinitely.

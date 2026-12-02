@@ -63,7 +63,7 @@
 
 - **Query Per Second(QPS)**: $\frac{Total\ Queries\ in\ a\ day}{86400\ sec}$
 - **Peak QPS**: $2\ \times$ Avg. QPS
-- **Ingress** (Incoming bandwidth usage): $\frac{Storage per Day}{86400}$
+- **Ingress** (Incoming bandwidth usage): $\frac{Storage\ per\ Day}{86400}$
 - **Egress** (Outgoing bandwidth usage): ${Ingress} \times {\frac{Read}{Write}}$
 
 ## Minimal Findings

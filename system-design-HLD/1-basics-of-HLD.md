@@ -4,7 +4,7 @@ Fault tolerance is a system's ability to continue operating properly and without
 
 ## Stateful architecture
 
-A stateful server remembers client data or **state** from one request to the next. Web server stores session data locally in its own RAM or hard drive.
+A stateful server **remembers client data or state** from one request to the next. Web server stores session data locally in its own RAM or hard drive.
 
 For horizontal scaling with stateful architecture, **Sticky sessions** is used, where load balancer attaches a digital sticky note (IP address or browser cookie) which forces a client to connect to same server each time.
 

@@ -17,7 +17,6 @@ Non-functional requirements
 
 - Total users: 2 Billion
 - 1 user sends 10 messages to 4 people in a day
--
 
 1. DAU = 50 Million
 2. Total messages in a day = 40 x 50 Million = 2 Billion messages/day
